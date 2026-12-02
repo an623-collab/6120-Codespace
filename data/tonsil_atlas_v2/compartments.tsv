@@ -1,0 +1,3 @@
+cell_type	annotation_version	HCATonsilData_package_version	h5ad_path	cells	genes
+epithelial	2.0	1.8.0	data/tonsil_atlas_v2/epithelial_RNA_v2.0.h5ad	NA	NA
+myeloid	2.0	1.8.0	data/tonsil_atlas_v2/myeloid_RNA_v2.0.h5ad	NA	NA

@@ -1,0 +1,10 @@
+name: tonsil-r43
+channels:
+  - conda-forge
+  - bioconda
+dependencies:
+  - r-base=4.5
+  - python=3.12
+  - anndata
+  - bioconductor-hcatonsildata=1.8
+  - bioconductor-anndatar=1.2.3
